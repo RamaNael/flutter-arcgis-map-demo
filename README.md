@@ -20,11 +20,13 @@ A mobile GIS application built using Flutter and the official ArcGIS Maps SDK fo
 - ArcGIS REST Services
 - WGS 84 Spatial Reference
 
+
 ## Screenshots
 
 | Interactive Map | Feature Identification |
 | :---: | :---: |
-| <img src="Screenshots/pic1.jpeg" width="300"> | <img src="Screenshots/pic2.jpeg" width="300"> |
+| <img src="./riyadh_map/Screenshots/pic1.jpeg" width="300"> | <img src="./riyadh_map/Screenshots/pic2.jpeg" width="300"> |
+
 
 ## How It Works
 
